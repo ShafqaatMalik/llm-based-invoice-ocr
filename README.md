@@ -1,6 +1,6 @@
 
 
-# LLM-based Invoice OCR (FastAPI backend + Gradio frontend)
+# LLM-based Invoice OCR 
 
 An hybrid Invoice OCR pipeline that extracts structured JSON data from invoices. This project demonstrates an end-to-end intelligent document processing pipeline.
 
